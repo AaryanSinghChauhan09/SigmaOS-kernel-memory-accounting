@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-kernel-memory-accounting CLI.
 //!
 //!   kmem info                 /proc/meminfo summary (free-style)

@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-kernel-memory-accounting: real kernel memory accounting.
 //!
 //! Reads `/proc/meminfo` (system-wide) and cgroup v2 memory
