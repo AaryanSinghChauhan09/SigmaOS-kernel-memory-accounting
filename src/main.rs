@@ -17,17 +17,22 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-kernel-memory-accounting <command>\n\
+const USAGE: &str = "usage: sigmaos-kernel-memory-accounting <command>\n\
          \n\
          commands:\n\
          \x20 info\n\
          \x20 detail\n\
          \x20 self\n\
-         \x20 tree [DEPTH]"
-    );
+         \x20 tree [DEPTH]";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn kb(b: u64) -> u64 {
@@ -116,7 +121,7 @@ fn print_cgroup(c: &kernel_memory_accounting::CgroupMem) {
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.is_empty() || args[0] == "-h" || args[0] == "--help" {
-        usage();
+        help();
     }
     match args[0].as_str() {
         "info" => match meminfo() {
