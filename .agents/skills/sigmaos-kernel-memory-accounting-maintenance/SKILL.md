@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-memory-accounting-maintenance
-description: Maintain SigmaOS-kernel-memory-accounting (system): kernel memory accounting component
+description: "Maintain SigmaOS-kernel-memory-accounting (system): kernel memory accounting component"
 ---
 
 # SigmaOS-kernel-memory-accounting Maintenance & Parity Skill
