@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-abs
+# AGENTS.md — SigmaOS-kernel-memory-accounting
 
 ## Build & Test
 
