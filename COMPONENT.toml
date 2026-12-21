@@ -3,7 +3,7 @@ name = "SigmaOS-kernel-memory-accounting"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "kernel memory accounting component"
+description = "real kernel memory accounting"
 upstream = []
 
 [contract]

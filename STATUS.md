@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** kernel memory accounting component
+- **Description:** real kernel memory accounting
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-kernel-memory-accounting` · Version `0.1.0` · Kind `kernel_subsystem` · Category `Kernel`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
