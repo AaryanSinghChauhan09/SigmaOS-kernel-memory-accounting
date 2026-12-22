@@ -1,6 +1,6 @@
 # SigmaOS-kernel-memory-accounting
 
-- **Description:** kernel memory accounting component
+- **Description:** real kernel memory accounting
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~509 non-empty LOC
 - **Tests:** `tests/` present
