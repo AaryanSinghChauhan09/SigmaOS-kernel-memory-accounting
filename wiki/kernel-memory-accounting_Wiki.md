@@ -4,7 +4,7 @@ kernel memory accounting component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-kernel-memory-accounting`
 - **Maturity:** Implemented
 - **Language:** rust
 
